@@ -1,0 +1,576 @@
+{
+  "$schema": "https://vega.github.io/schema/vega/v6.json",
+  "axes": [
+    {
+      "grid": false,
+      "labelAlign": "right",
+      "labelAngle": 270,
+      "labelBaseline": "middle",
+      "orient": "bottom",
+      "scale": "x",
+      "title": "column",
+      "zindex": 1
+    },
+    {
+      "grid": false,
+      "orient": "left",
+      "scale": "y",
+      "title": "row",
+      "zindex": 1
+    }
+  ],
+  "background": "transparent",
+  "config": {
+    "axis": {
+      "gridOpacity": 0.25
+    }
+  },
+  "data": [
+    {
+      "name": "param_dad5aee8a2b2a94c_store",
+      "transform": [
+        {
+          "sort": {
+            "field": "_vgsid_"
+          },
+          "type": "collect"
+        }
+      ]
+    },
+    {
+      "name": "data-4a84b138a6585d1b62899575313c3dda",
+      "values": [
+        {
+          "column": "Age",
+          "r": 1,
+          "row": "Age"
+        },
+        {
+          "column": "Age",
+          "r": -0.029603100131808353,
+          "row": "Daily Usage (hours)"
+        },
+        {
+          "column": "Age",
+          "r": 0.002918094905930447,
+          "row": "Weekend Extra Hours"
+        },
+        {
+          "column": "Age",
+          "r": 0.01263145337830129,
+          "row": "Sleep Duration (hours)"
+        },
+        {
+          "column": "Age",
+          "r": 0.030932875410363617,
+          "row": "Sleep Quality Score"
+        },
+        {
+          "column": "Age",
+          "r": -0.020695517450188546,
+          "row": "Perceived Stress Score"
+        },
+        {
+          "column": "Age",
+          "r": 0.022554988238935963,
+          "row": "Mental Health Index"
+        },
+        {
+          "column": "Age",
+          "r": 0.028109899571722243,
+          "row": "Academic Performance (GPA)"
+        },
+        {
+          "column": "Daily Usage (hours)",
+          "r": -0.029603100131808353,
+          "row": "Age"
+        },
+        {
+          "column": "Daily Usage (hours)",
+          "r": 1,
+          "row": "Daily Usage (hours)"
+        },
+        {
+          "column": "Daily Usage (hours)",
+          "r": -0.009571956505709146,
+          "row": "Weekend Extra Hours"
+        },
+        {
+          "column": "Daily Usage (hours)",
+          "r": -0.7159026019117344,
+          "row": "Sleep Duration (hours)"
+        },
+        {
+          "column": "Daily Usage (hours)",
+          "r": -0.6812902859629001,
+          "row": "Sleep Quality Score"
+        },
+        {
+          "column": "Daily Usage (hours)",
+          "r": 0.7544702753671018,
+          "row": "Perceived Stress Score"
+        },
+        {
+          "column": "Daily Usage (hours)",
+          "r": -0.8499077942620495,
+          "row": "Mental Health Index"
+        },
+        {
+          "column": "Daily Usage (hours)",
+          "r": -0.7100570097787984,
+          "row": "Academic Performance (GPA)"
+        },
+        {
+          "column": "Weekend Extra Hours",
+          "r": 0.002918094905930447,
+          "row": "Age"
+        },
+        {
+          "column": "Weekend Extra Hours",
+          "r": -0.009571956505709146,
+          "row": "Daily Usage (hours)"
+        },
+        {
+          "column": "Weekend Extra Hours",
+          "r": 1,
+          "row": "Weekend Extra Hours"
+        },
+        {
+          "column": "Weekend Extra Hours",
+          "r": 0.016668087767516444,
+          "row": "Sleep Duration (hours)"
+        },
+        {
+          "column": "Weekend Extra Hours",
+          "r": 0.012123634099082585,
+          "row": "Sleep Quality Score"
+        },
+        {
+          "column": "Weekend Extra Hours",
+          "r": 0.0011981975950856357,
+          "row": "Perceived Stress Score"
+        },
+        {
+          "column": "Weekend Extra Hours",
+          "r": 0.004026442213722781,
+          "row": "Mental Health Index"
+        },
+        {
+          "column": "Weekend Extra Hours",
+          "r": 0.012274645077267147,
+          "row": "Academic Performance (GPA)"
+        },
+        {
+          "column": "Sleep Duration (hours)",
+          "r": 0.01263145337830129,
+          "row": "Age"
+        },
+        {
+          "column": "Sleep Duration (hours)",
+          "r": -0.7159026019117344,
+          "row": "Daily Usage (hours)"
+        },
+        {
+          "column": "Sleep Duration (hours)",
+          "r": 0.016668087767516444,
+          "row": "Weekend Extra Hours"
+        },
+        {
+          "column": "Sleep Duration (hours)",
+          "r": 1,
+          "row": "Sleep Duration (hours)"
+        },
+        {
+          "column": "Sleep Duration (hours)",
+          "r": 0.747737017196371,
+          "row": "Sleep Quality Score"
+        },
+        {
+          "column": "Sleep Duration (hours)",
+          "r": -0.6616571379469344,
+          "row": "Perceived Stress Score"
+        },
+        {
+          "column": "Sleep Duration (hours)",
+          "r": 0.7742200604571479,
+          "row": "Mental Health Index"
+        },
+        {
+          "column": "Sleep Duration (hours)",
+          "r": 0.5952634957755109,
+          "row": "Academic Performance (GPA)"
+        },
+        {
+          "column": "Sleep Quality Score",
+          "r": 0.030932875410363617,
+          "row": "Age"
+        },
+        {
+          "column": "Sleep Quality Score",
+          "r": -0.6812902859629001,
+          "row": "Daily Usage (hours)"
+        },
+        {
+          "column": "Sleep Quality Score",
+          "r": 0.012123634099082585,
+          "row": "Weekend Extra Hours"
+        },
+        {
+          "column": "Sleep Quality Score",
+          "r": 0.747737017196371,
+          "row": "Sleep Duration (hours)"
+        },
+        {
+          "column": "Sleep Quality Score",
+          "r": 1,
+          "row": "Sleep Quality Score"
+        },
+        {
+          "column": "Sleep Quality Score",
+          "r": -0.576453341045238,
+          "row": "Perceived Stress Score"
+        },
+        {
+          "column": "Sleep Quality Score",
+          "r": 0.6624234528342394,
+          "row": "Mental Health Index"
+        },
+        {
+          "column": "Sleep Quality Score",
+          "r": 0.5292698488348075,
+          "row": "Academic Performance (GPA)"
+        },
+        {
+          "column": "Perceived Stress Score",
+          "r": -0.020695517450188546,
+          "row": "Age"
+        },
+        {
+          "column": "Perceived Stress Score",
+          "r": 0.7544702753671018,
+          "row": "Daily Usage (hours)"
+        },
+        {
+          "column": "Perceived Stress Score",
+          "r": 0.0011981975950856357,
+          "row": "Weekend Extra Hours"
+        },
+        {
+          "column": "Perceived Stress Score",
+          "r": -0.6616571379469344,
+          "row": "Sleep Duration (hours)"
+        },
+        {
+          "column": "Perceived Stress Score",
+          "r": -0.576453341045238,
+          "row": "Sleep Quality Score"
+        },
+        {
+          "column": "Perceived Stress Score",
+          "r": 1,
+          "row": "Perceived Stress Score"
+        },
+        {
+          "column": "Perceived Stress Score",
+          "r": -0.7737438369802649,
+          "row": "Mental Health Index"
+        },
+        {
+          "column": "Perceived Stress Score",
+          "r": -0.6509214121051641,
+          "row": "Academic Performance (GPA)"
+        },
+        {
+          "column": "Mental Health Index",
+          "r": 0.022554988238935963,
+          "row": "Age"
+        },
+        {
+          "column": "Mental Health Index",
+          "r": -0.8499077942620495,
+          "row": "Daily Usage (hours)"
+        },
+        {
+          "column": "Mental Health Index",
+          "r": 0.004026442213722781,
+          "row": "Weekend Extra Hours"
+        },
+        {
+          "column": "Mental Health Index",
+          "r": 0.7742200604571479,
+          "row": "Sleep Duration (hours)"
+        },
+        {
+          "column": "Mental Health Index",
+          "r": 0.6624234528342394,
+          "row": "Sleep Quality Score"
+        },
+        {
+          "column": "Mental Health Index",
+          "r": -0.7737438369802649,
+          "row": "Perceived Stress Score"
+        },
+        {
+          "column": "Mental Health Index",
+          "r": 1,
+          "row": "Mental Health Index"
+        },
+        {
+          "column": "Mental Health Index",
+          "r": 0.659418549977802,
+          "row": "Academic Performance (GPA)"
+        },
+        {
+          "column": "Academic Performance (GPA)",
+          "r": 0.028109899571722243,
+          "row": "Age"
+        },
+        {
+          "column": "Academic Performance (GPA)",
+          "r": -0.7100570097787984,
+          "row": "Daily Usage (hours)"
+        },
+        {
+          "column": "Academic Performance (GPA)",
+          "r": 0.012274645077267147,
+          "row": "Weekend Extra Hours"
+        },
+        {
+          "column": "Academic Performance (GPA)",
+          "r": 0.5952634957755109,
+          "row": "Sleep Duration (hours)"
+        },
+        {
+          "column": "Academic Performance (GPA)",
+          "r": 0.5292698488348075,
+          "row": "Sleep Quality Score"
+        },
+        {
+          "column": "Academic Performance (GPA)",
+          "r": -0.6509214121051641,
+          "row": "Perceived Stress Score"
+        },
+        {
+          "column": "Academic Performance (GPA)",
+          "r": 0.659418549977802,
+          "row": "Mental Health Index"
+        },
+        {
+          "column": "Academic Performance (GPA)",
+          "r": 1,
+          "row": "Academic Performance (GPA)"
+        }
+      ]
+    },
+    {
+      "name": "data_0",
+      "source": "data-4a84b138a6585d1b62899575313c3dda",
+      "transform": [
+        {
+          "as": "_vgsid_",
+          "type": "identifier"
+        },
+        {
+          "expr": "isValid(datum[\"r\"]) && isFinite(+datum[\"r\"])",
+          "type": "filter"
+        }
+      ]
+    }
+  ],
+  "height": 300,
+  "legends": [
+    {
+      "encode": {
+        "gradient": {
+          "update": {
+            "opacity": {
+              "value": 1
+            }
+          }
+        }
+      },
+      "fill": "color",
+      "gradientLength": {
+        "signal": "clamp(height, 64, 200)"
+      },
+      "title": "r"
+    }
+  ],
+  "marks": [
+    {
+      "encode": {
+        "update": {
+          "description": {
+            "signal": "\"column: \" + (isValid(datum[\"column\"]) ? isArray(datum[\"column\"]) ? join(datum[\"column\"], ' ') : datum[\"column\"] : \"\"+datum[\"column\"]) + \"; row: \" + (isValid(datum[\"row\"]) ? isArray(datum[\"row\"]) ? join(datum[\"row\"], ' ') : datum[\"row\"] : \"\"+datum[\"row\"]) + \"; r: \" + (format(datum[\"r\"], \"\"))"
+          },
+          "fill": {
+            "field": "r",
+            "scale": "color"
+          },
+          "height": {
+            "signal": "max(0.25, bandwidth('y'))"
+          },
+          "opacity": [
+            {
+              "test": "!length(data(\"param_dad5aee8a2b2a94c_store\")) || vlSelectionIdTest(\"param_dad5aee8a2b2a94c_store\", datum)",
+              "value": 1
+            },
+            {
+              "value": 0.75
+            }
+          ],
+          "tooltip": {
+            "signal": "{\"row\": isValid(datum[\"row\"]) ? isArray(datum[\"row\"]) ? join(datum[\"row\"], '\\n') : datum[\"row\"] : \"\"+datum[\"row\"], \"column\": isValid(datum[\"column\"]) ? isArray(datum[\"column\"]) ? join(datum[\"column\"], '\\n') : datum[\"column\"] : \"\"+datum[\"column\"], \"r\": format(datum[\"r\"], \".2f\")}"
+          },
+          "width": {
+            "signal": "max(0.25, bandwidth('x'))"
+          },
+          "x": {
+            "field": "column",
+            "scale": "x"
+          },
+          "y": {
+            "field": "row",
+            "scale": "y"
+          }
+        }
+      },
+      "from": {
+        "data": "data_0"
+      },
+      "interactive": true,
+      "name": "marks",
+      "style": [
+        "rect"
+      ],
+      "type": "rect"
+    }
+  ],
+  "padding": 5,
+  "scales": [
+    {
+      "domain": {
+        "data": "data_0",
+        "field": "column",
+        "sort": true
+      },
+      "name": "x",
+      "paddingInner": 0,
+      "paddingOuter": 0,
+      "range": [
+        0,
+        {
+          "signal": "width"
+        }
+      ],
+      "type": "band"
+    },
+    {
+      "domain": {
+        "data": "data_0",
+        "field": "row",
+        "sort": true
+      },
+      "name": "y",
+      "paddingInner": 0,
+      "paddingOuter": 0,
+      "range": [
+        0,
+        {
+          "signal": "height"
+        }
+      ],
+      "type": "band"
+    },
+    {
+      "domain": [
+        -1,
+        1
+      ],
+      "interpolate": "hcl",
+      "name": "color",
+      "range": {
+        "scheme": "redblue"
+      },
+      "type": "linear",
+      "zero": true
+    }
+  ],
+  "signals": [
+    {
+      "name": "unit",
+      "on": [
+        {
+          "events": "pointermove",
+          "update": "isTuple(group()) ? group() : unit"
+        }
+      ],
+      "value": {}
+    },
+    {
+      "name": "param_dad5aee8a2b2a94c",
+      "update": "vlSelectionResolve(\"param_dad5aee8a2b2a94c_store\", \"union\", true, true)"
+    },
+    {
+      "name": "param_dad5aee8a2b2a94c_tuple",
+      "on": [
+        {
+          "events": [
+            {
+              "source": "scope",
+              "type": "pointerover"
+            }
+          ],
+          "force": true,
+          "update": "datum && item().mark.marktype !== 'group' && indexof(item().mark.role, 'legend') < 0 ? {unit: \"\", _vgsid_: (item().isVoronoi ? datum.datum : datum)[\"_vgsid_\"]} : null"
+        },
+        {
+          "events": [
+            {
+              "source": "view",
+              "type": "pointerout"
+            }
+          ],
+          "update": "null"
+        }
+      ]
+    },
+    {
+      "name": "param_dad5aee8a2b2a94c_toggle",
+      "on": [
+        {
+          "events": [
+            {
+              "source": "scope",
+              "type": "pointerover"
+            }
+          ],
+          "update": "event.shiftKey"
+        },
+        {
+          "events": [
+            {
+              "source": "view",
+              "type": "pointerout"
+            }
+          ],
+          "update": "false"
+        }
+      ],
+      "value": false
+    },
+    {
+      "name": "param_dad5aee8a2b2a94c_modify",
+      "on": [
+        {
+          "events": {
+            "signal": "param_dad5aee8a2b2a94c_tuple"
+          },
+          "update": "modify(\"param_dad5aee8a2b2a94c_store\", param_dad5aee8a2b2a94c_toggle ? null : param_dad5aee8a2b2a94c_tuple, param_dad5aee8a2b2a94c_toggle ? null : true, param_dad5aee8a2b2a94c_toggle ? param_dad5aee8a2b2a94c_tuple : null)"
+        }
+      ]
+    }
+  ],
+  "style": "cell",
+  "width": 300
+}
