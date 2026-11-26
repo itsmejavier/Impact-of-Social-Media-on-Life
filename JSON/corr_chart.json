@@ -8,14 +8,14 @@
       "labelBaseline": "middle",
       "orient": "bottom",
       "scale": "x",
-      "title": "column",
+      "title": "Column",
       "zindex": 1
     },
     {
       "grid": false,
       "orient": "left",
       "scale": "y",
-      "title": "row",
+      "title": "Row",
       "zindex": 1
     }
   ],
@@ -38,325 +38,389 @@
       ]
     },
     {
-      "name": "data-4a84b138a6585d1b62899575313c3dda",
+      "name": "data-7165685229096c61a05468b62c0d1796",
       "values": [
         {
           "column": "Age",
+          "pairwise_n": 4500,
           "r": 1,
           "row": "Age"
         },
         {
           "column": "Age",
+          "pairwise_n": 4500,
           "r": -0.029603100131808353,
           "row": "Daily Usage (hours)"
         },
         {
           "column": "Age",
+          "pairwise_n": 4500,
           "r": 0.002918094905930447,
           "row": "Weekend Extra Hours"
         },
         {
           "column": "Age",
+          "pairwise_n": 4500,
           "r": 0.01263145337830129,
           "row": "Sleep Duration (hours)"
         },
         {
           "column": "Age",
+          "pairwise_n": 4500,
           "r": 0.030932875410363617,
           "row": "Sleep Quality Score"
         },
         {
           "column": "Age",
+          "pairwise_n": 4454,
           "r": -0.020695517450188546,
           "row": "Perceived Stress Score"
         },
         {
           "column": "Age",
+          "pairwise_n": 4500,
           "r": 0.022554988238935963,
           "row": "Mental Health Index"
         },
         {
           "column": "Age",
+          "pairwise_n": 4415,
           "r": 0.028109899571722243,
           "row": "Academic Performance (GPA)"
         },
         {
           "column": "Daily Usage (hours)",
+          "pairwise_n": 4500,
           "r": -0.029603100131808353,
           "row": "Age"
         },
         {
           "column": "Daily Usage (hours)",
+          "pairwise_n": 4500,
           "r": 1,
           "row": "Daily Usage (hours)"
         },
         {
           "column": "Daily Usage (hours)",
+          "pairwise_n": 4500,
           "r": -0.009571956505709146,
           "row": "Weekend Extra Hours"
         },
         {
           "column": "Daily Usage (hours)",
+          "pairwise_n": 4500,
           "r": -0.7159026019117344,
           "row": "Sleep Duration (hours)"
         },
         {
           "column": "Daily Usage (hours)",
+          "pairwise_n": 4500,
           "r": -0.6812902859629001,
           "row": "Sleep Quality Score"
         },
         {
           "column": "Daily Usage (hours)",
+          "pairwise_n": 4454,
           "r": 0.7544702753671018,
           "row": "Perceived Stress Score"
         },
         {
           "column": "Daily Usage (hours)",
+          "pairwise_n": 4500,
           "r": -0.8499077942620495,
           "row": "Mental Health Index"
         },
         {
           "column": "Daily Usage (hours)",
+          "pairwise_n": 4415,
           "r": -0.7100570097787984,
           "row": "Academic Performance (GPA)"
         },
         {
           "column": "Weekend Extra Hours",
+          "pairwise_n": 4500,
           "r": 0.002918094905930447,
           "row": "Age"
         },
         {
           "column": "Weekend Extra Hours",
+          "pairwise_n": 4500,
           "r": -0.009571956505709146,
           "row": "Daily Usage (hours)"
         },
         {
           "column": "Weekend Extra Hours",
+          "pairwise_n": 4500,
           "r": 1,
           "row": "Weekend Extra Hours"
         },
         {
           "column": "Weekend Extra Hours",
+          "pairwise_n": 4500,
           "r": 0.016668087767516444,
           "row": "Sleep Duration (hours)"
         },
         {
           "column": "Weekend Extra Hours",
+          "pairwise_n": 4500,
           "r": 0.012123634099082585,
           "row": "Sleep Quality Score"
         },
         {
           "column": "Weekend Extra Hours",
+          "pairwise_n": 4454,
           "r": 0.0011981975950856357,
           "row": "Perceived Stress Score"
         },
         {
           "column": "Weekend Extra Hours",
+          "pairwise_n": 4500,
           "r": 0.004026442213722781,
           "row": "Mental Health Index"
         },
         {
           "column": "Weekend Extra Hours",
+          "pairwise_n": 4415,
           "r": 0.012274645077267147,
           "row": "Academic Performance (GPA)"
         },
         {
           "column": "Sleep Duration (hours)",
+          "pairwise_n": 4500,
           "r": 0.01263145337830129,
           "row": "Age"
         },
         {
           "column": "Sleep Duration (hours)",
+          "pairwise_n": 4500,
           "r": -0.7159026019117344,
           "row": "Daily Usage (hours)"
         },
         {
           "column": "Sleep Duration (hours)",
+          "pairwise_n": 4500,
           "r": 0.016668087767516444,
           "row": "Weekend Extra Hours"
         },
         {
           "column": "Sleep Duration (hours)",
+          "pairwise_n": 4500,
           "r": 1,
           "row": "Sleep Duration (hours)"
         },
         {
           "column": "Sleep Duration (hours)",
+          "pairwise_n": 4500,
           "r": 0.747737017196371,
           "row": "Sleep Quality Score"
         },
         {
           "column": "Sleep Duration (hours)",
+          "pairwise_n": 4454,
           "r": -0.6616571379469344,
           "row": "Perceived Stress Score"
         },
         {
           "column": "Sleep Duration (hours)",
+          "pairwise_n": 4500,
           "r": 0.7742200604571479,
           "row": "Mental Health Index"
         },
         {
           "column": "Sleep Duration (hours)",
+          "pairwise_n": 4415,
           "r": 0.5952634957755109,
           "row": "Academic Performance (GPA)"
         },
         {
           "column": "Sleep Quality Score",
+          "pairwise_n": 4500,
           "r": 0.030932875410363617,
           "row": "Age"
         },
         {
           "column": "Sleep Quality Score",
+          "pairwise_n": 4500,
           "r": -0.6812902859629001,
           "row": "Daily Usage (hours)"
         },
         {
           "column": "Sleep Quality Score",
+          "pairwise_n": 4500,
           "r": 0.012123634099082585,
           "row": "Weekend Extra Hours"
         },
         {
           "column": "Sleep Quality Score",
+          "pairwise_n": 4500,
           "r": 0.747737017196371,
           "row": "Sleep Duration (hours)"
         },
         {
           "column": "Sleep Quality Score",
+          "pairwise_n": 4500,
           "r": 1,
           "row": "Sleep Quality Score"
         },
         {
           "column": "Sleep Quality Score",
+          "pairwise_n": 4454,
           "r": -0.576453341045238,
           "row": "Perceived Stress Score"
         },
         {
           "column": "Sleep Quality Score",
+          "pairwise_n": 4500,
           "r": 0.6624234528342394,
           "row": "Mental Health Index"
         },
         {
           "column": "Sleep Quality Score",
+          "pairwise_n": 4415,
           "r": 0.5292698488348075,
           "row": "Academic Performance (GPA)"
         },
         {
           "column": "Perceived Stress Score",
+          "pairwise_n": 4454,
           "r": -0.020695517450188546,
           "row": "Age"
         },
         {
           "column": "Perceived Stress Score",
+          "pairwise_n": 4454,
           "r": 0.7544702753671018,
           "row": "Daily Usage (hours)"
         },
         {
           "column": "Perceived Stress Score",
+          "pairwise_n": 4454,
           "r": 0.0011981975950856357,
           "row": "Weekend Extra Hours"
         },
         {
           "column": "Perceived Stress Score",
+          "pairwise_n": 4454,
           "r": -0.6616571379469344,
           "row": "Sleep Duration (hours)"
         },
         {
           "column": "Perceived Stress Score",
+          "pairwise_n": 4454,
           "r": -0.576453341045238,
           "row": "Sleep Quality Score"
         },
         {
           "column": "Perceived Stress Score",
+          "pairwise_n": 4454,
           "r": 1,
           "row": "Perceived Stress Score"
         },
         {
           "column": "Perceived Stress Score",
+          "pairwise_n": 4454,
           "r": -0.7737438369802649,
           "row": "Mental Health Index"
         },
         {
           "column": "Perceived Stress Score",
+          "pairwise_n": 4369,
           "r": -0.6509214121051641,
           "row": "Academic Performance (GPA)"
         },
         {
           "column": "Mental Health Index",
+          "pairwise_n": 4500,
           "r": 0.022554988238935963,
           "row": "Age"
         },
         {
           "column": "Mental Health Index",
+          "pairwise_n": 4500,
           "r": -0.8499077942620495,
           "row": "Daily Usage (hours)"
         },
         {
           "column": "Mental Health Index",
+          "pairwise_n": 4500,
           "r": 0.004026442213722781,
           "row": "Weekend Extra Hours"
         },
         {
           "column": "Mental Health Index",
+          "pairwise_n": 4500,
           "r": 0.7742200604571479,
           "row": "Sleep Duration (hours)"
         },
         {
           "column": "Mental Health Index",
+          "pairwise_n": 4500,
           "r": 0.6624234528342394,
           "row": "Sleep Quality Score"
         },
         {
           "column": "Mental Health Index",
+          "pairwise_n": 4454,
           "r": -0.7737438369802649,
           "row": "Perceived Stress Score"
         },
         {
           "column": "Mental Health Index",
+          "pairwise_n": 4500,
           "r": 1,
           "row": "Mental Health Index"
         },
         {
           "column": "Mental Health Index",
+          "pairwise_n": 4415,
           "r": 0.659418549977802,
           "row": "Academic Performance (GPA)"
         },
         {
           "column": "Academic Performance (GPA)",
+          "pairwise_n": 4415,
           "r": 0.028109899571722243,
           "row": "Age"
         },
         {
           "column": "Academic Performance (GPA)",
+          "pairwise_n": 4415,
           "r": -0.7100570097787984,
           "row": "Daily Usage (hours)"
         },
         {
           "column": "Academic Performance (GPA)",
+          "pairwise_n": 4415,
           "r": 0.012274645077267147,
           "row": "Weekend Extra Hours"
         },
         {
           "column": "Academic Performance (GPA)",
+          "pairwise_n": 4415,
           "r": 0.5952634957755109,
           "row": "Sleep Duration (hours)"
         },
         {
           "column": "Academic Performance (GPA)",
+          "pairwise_n": 4415,
           "r": 0.5292698488348075,
           "row": "Sleep Quality Score"
         },
         {
           "column": "Academic Performance (GPA)",
+          "pairwise_n": 4369,
           "r": -0.6509214121051641,
           "row": "Perceived Stress Score"
         },
         {
           "column": "Academic Performance (GPA)",
+          "pairwise_n": 4415,
           "r": 0.659418549977802,
           "row": "Mental Health Index"
         },
         {
           "column": "Academic Performance (GPA)",
+          "pairwise_n": 4415,
           "r": 1,
           "row": "Academic Performance (GPA)"
         }
@@ -364,7 +428,7 @@
     },
     {
       "name": "data_0",
-      "source": "data-4a84b138a6585d1b62899575313c3dda",
+      "source": "data-7165685229096c61a05468b62c0d1796",
       "transform": [
         {
           "as": "_vgsid_",
@@ -377,7 +441,7 @@
       ]
     }
   ],
-  "height": 300,
+  "height": 350,
   "legends": [
     {
       "encode": {
@@ -393,7 +457,7 @@
       "gradientLength": {
         "signal": "clamp(height, 64, 200)"
       },
-      "title": "r"
+      "title": "Correlation Coefficient"
     }
   ],
   "marks": [
@@ -401,7 +465,7 @@
       "encode": {
         "update": {
           "description": {
-            "signal": "\"column: \" + (isValid(datum[\"column\"]) ? isArray(datum[\"column\"]) ? join(datum[\"column\"], ' ') : datum[\"column\"] : \"\"+datum[\"column\"]) + \"; row: \" + (isValid(datum[\"row\"]) ? isArray(datum[\"row\"]) ? join(datum[\"row\"], ' ') : datum[\"row\"] : \"\"+datum[\"row\"]) + \"; r: \" + (format(datum[\"r\"], \"\"))"
+            "signal": "\"Column: \" + (isValid(datum[\"column\"]) ? isArray(datum[\"column\"]) ? join(datum[\"column\"], ' ') : datum[\"column\"] : \"\"+datum[\"column\"]) + \"; Row: \" + (isValid(datum[\"row\"]) ? isArray(datum[\"row\"]) ? join(datum[\"row\"], ' ') : datum[\"row\"] : \"\"+datum[\"row\"]) + \"; Correlation Coefficient: \" + (format(datum[\"r\"], \"\")) + \"; Pairwise Valid n: \" + (format(datum[\"pairwise_n\"], \",d\"))"
           },
           "fill": {
             "field": "r",
@@ -420,7 +484,7 @@
             }
           ],
           "tooltip": {
-            "signal": "{\"row\": isValid(datum[\"row\"]) ? isArray(datum[\"row\"]) ? join(datum[\"row\"], '\\n') : datum[\"row\"] : \"\"+datum[\"row\"], \"column\": isValid(datum[\"column\"]) ? isArray(datum[\"column\"]) ? join(datum[\"column\"], '\\n') : datum[\"column\"] : \"\"+datum[\"column\"], \"r\": format(datum[\"r\"], \".2f\")}"
+            "signal": "{\"Row\": isValid(datum[\"row\"]) ? isArray(datum[\"row\"]) ? join(datum[\"row\"], '\\n') : datum[\"row\"] : \"\"+datum[\"row\"], \"Column\": isValid(datum[\"column\"]) ? isArray(datum[\"column\"]) ? join(datum[\"column\"], '\\n') : datum[\"column\"] : \"\"+datum[\"column\"], \"Correlation Coefficient\": format(datum[\"r\"], \".2f\"), \"Pairwise Valid n\": format(datum[\"pairwise_n\"], \",d\")}"
           },
           "width": {
             "signal": "max(0.25, bandwidth('x'))"
@@ -572,5 +636,5 @@
     }
   ],
   "style": "cell",
-  "width": 300
+  "width": 350
 }

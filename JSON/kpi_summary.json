@@ -1,0 +1,19 @@
+{
+  "records": 4500,
+  "total_records": 4500,
+  "daily_usage": {
+    "mean": 5.295933333333333,
+    "median": 4.7
+  },
+  "stress": {
+    "mean": 13.512123933542883,
+    "n_valid": 4454,
+    "n_total": 4500
+  },
+  "gpa": {
+    "mean": 3.429281993204983,
+    "n_valid": 4415,
+    "n_total": 4500
+  },
+  "beneficial_pct": 81.8
+}
